@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How CYCLE RISK Private Backup encrypts, stores and verifies the owner's private backups in Google Drive.">
+  <meta name="referrer" content="no-referrer">
+  <title>CYCLE RISK Private Backup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="wordmark" href="index.html" aria-label="CYCLE RISK Private Backup home"><span class="mark" aria-hidden="true"></span>CYCLE RISK</a>
+    <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Overview</a><a href="privacy.html">Privacy policy</a></nav>
+  </div></header>
+  <main id="main">
+    <div class="band"><div class="wrap hero">
+      <h1><span>CYCLE RISK</span> Private Backup</h1>
+      <div class="intro">
+        <p>A private service for the CYCLE RISK owner. It saves encrypted copies of the owner’s records in Google Drive so they can be recovered if a working copy is lost.</p>
+        <a class="hero-link" href="privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a>
+      </div>
+    </div></div>
+    <section class="wrap details" aria-labelledby="how">
+      <h2 id="how">How a backup works</h2>
+      <dl class="steps">
+        <div><dt>Authorize</dt><dd>The owner gives the service permission to create and manage its backup files in Google Drive. Access uses Google’s per-file permission, <code>drive.file</code>.</dd></div>
+        <div><dt>Encrypt</dt><dd>The service encrypts each archive before sending it to the owner’s private Drive folder. The owner keeps a separate recovery key.</dd></div>
+        <div><dt>Verify and recover</dt><dd>After upload, the service reads the archive back and checks its SHA-256 digest. A recovery test downloads a copy, decrypts it in isolation and checks that the records can be read.</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>CYCLE RISK Private Backup</span><a href="mailto:macmoraai@gmail.com">Contact support</a></div></footer>
+</body>
+</html>

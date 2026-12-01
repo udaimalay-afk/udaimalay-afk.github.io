@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How CYCLE RISK Private Backup handles Google Drive permissions, encrypted archives, recovery and deletion.">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy policy · CYCLE RISK Private Backup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="wrap mast-inner">
+    <a class="wordmark" href="index.html" aria-label="CYCLE RISK Private Backup home"><span class="mark" aria-hidden="true"></span>CYCLE RISK</a>
+    <nav aria-label="Main navigation"><a href="index.html">Overview</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+  </div></header>
+  <main id="main">
+    <div class="band"><div class="wrap policy-head"><p>CYCLE RISK Private Backup</p><h1>Privacy policy</h1><p class="date">Last updated <time datetime="2026-12-01">1 December 2026</time></p></div></div>
+    <div class="wrap policy-body">
+      <nav class="contents" aria-label="Policy sections">
+        <a href="#access">Google Drive access</a>
+        <a href="#use">Use and protection</a>
+        <a href="#sharing">Sharing and hosting</a>
+        <a href="#retention">Retention and deletion</a>
+        <a href="#revoke">Revoking access</a>
+        <a href="#contact">Privacy contact</a>
+      </nav>
+      <article aria-label="Privacy policy details">
+        <section id="access"><h2>Google Drive access</h2>
+          <p>The CYCLE RISK operator runs this service for the owner of the backup records. When the owner authorizes it, the app requests <code>drive.file</code>. This permission allows it to create files and to read, edit or delete files the app created or the owner specifically opened or shared with the app. The backup workflow uses it for its own archives and verification files in a private folder.</p>
+          <p>The service reads encrypted archive bytes and file metadata such as names, identifiers, sizes, timestamps and checksums. It writes backup and recovery status files so the owner can detect a missed or failed backup.</p>
+        </section>
+        <section id="use"><h2>Use and protection</h2>
+          <p>The service uses Google Drive data to store backups, verify uploads, test recovery and notify the owner of backup problems. Each archive is encrypted before upload and transferred over an encrypted connection. Drive retains the encrypted file and its ordinary file metadata. Filenames and status files can reveal times and verification digests.</p>
+          <p>The service keeps the Google authorization token in protected local storage for unattended backups. Recovery keys and authorization credentials are kept separately from the Drive archives. During a recovery test, the service decrypts a copy in restricted temporary storage and removes the working copy when the test finishes.</p>
+        </section>
+        <section id="sharing"><h2>Sharing and hosting</h2>
+          <p>Google Drive stores the backups in the owner’s account. An independent monitoring service authorized by the owner reads backup metadata to report failures and recoveries. Google user data is used exclusively for the backup and recovery purposes described here. The operator does not sell this data or use it for advertising. Use of Google API data follows the Google API Services User Data Policy, including its Limited Use requirements.</p>
+          <p>These informational pages use no analytics, advertising, sign-in forms or tracking cookies of their own. GitHub Pages hosts them and may log visitors’ IP addresses for security. Visiting the site gives it no access to your Drive.</p>
+          <p class="resources"><a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+        </section>
+        <section id="retention"><h2>Retention and deletion</h2>
+          <p>Encrypted archives and status files remain in the owner’s Drive until removed. The backup service currently has no automatic deletion schedule. The owner can keep older copies that contain unique records and remove superseded copies after verifying a retained recovery point.</p>
+          <p>To permanently delete a Drive copy, move it to Trash and then delete it from Trash. Copies already downloaded to another device are managed separately on that device. To stop new backups as well, revoke the connection.</p>
+        </section>
+        <section id="revoke"><h2>Revoking access</h2>
+          <p>Open your Google Account’s third-party connections, choose CYCLE RISK Private Backup and remove its access. This stops future access through that grant. Previously uploaded archives remain in your Drive until you delete them.</p>
+          <p><a href="https://myaccount.google.com/connections">Manage Google Account connections</a></p>
+        </section>
+        <section id="contact"><h2>Privacy contact</h2>
+          <p>For questions about this policy, help revoking access, or a request to delete data held by the operator, email CYCLE RISK support. Please keep passphrases, tokens and recovery keys private.</p>
+          <p><a href="mailto:macmoraai@gmail.com">macmoraai@gmail.com</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer><div class="wrap foot"><span>CYCLE RISK Private Backup</span><a href="index.html">Back to overview</a></div></footer>
+</body>
+</html>
